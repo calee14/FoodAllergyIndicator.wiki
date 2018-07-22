@@ -34,4 +34,7 @@ The app targets people who have food allergies and who aren't sure about the foo
 - ```HistoryViewController``` display a list of the past foods the user has taken pictures of
 
 ## Services
-- ```AllergyAPIService``` a service, probably going to be written in ```Objective-C```: that will take in an image url-lin; send it to the Clarifai API, and receive the results to display
+- ```AllergyAPIService``` a service, probably going to be written in ```Objective-C```: that will take in an image url-link; send it to the Clarifai API, and receive the results to display
+
+# Weekly Milestone
+## Week 4 - Usable Build
