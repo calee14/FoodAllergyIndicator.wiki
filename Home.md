@@ -22,3 +22,16 @@ The app targets people who have food allergies and who aren't sure about the foo
 - ```Allergies``` Data model to store the foods the user is allergic to
   - ```allergy: String```
   - ```isAllergic: Bool```
+
+## Views 
+- ```AllergyTableViewCell``` subclass of ```UITableViewCell``` to display the food allergies and images of it
+
+## Controllers
+- ```TakePhotoViewController``` display a ```UIView``` connected to the camera and allow the user to take a picture of the food
+- ```PhotoResultsViewController``` display the results from the api of the food and check if the food has any ingredients the user is allergic to
+- ```SetAllergiesViewController``` display the list of common food allergies so the user can select which ones the user is allergic to
+- ```CommonAllergiesViewController``` display the common food allergies so the user knows what they look like and gets a little education on what they should look for.
+- ```HistoryViewController``` display a list of the past foods the user has taken pictures of
+
+## Services
+- ```AllergyAPIService``` a service, probably going to be written in ```Objective-C```: that will take in an image url-lin; send it to the Clarifai API, and receive the results to display
