@@ -1,6 +1,6 @@
 Welcome to the FoodAllergyIndicator wiki!
 
-# FoodAlleryIndicator
+# FoodAllergyIndicator
 Allergy Indicator is an app that allows users to take pictures of their food and warn them if there are any ingredients in the food that they are allergic to. This app targets people who have food allergies and will try to prevent them from eating the wrong foods. The app will have multiple features that will help indicate the user if there are any allergies in the food they are eating. The main one is to have the user take a picture of the food and using a API the app should prompt the user if there are any allergies. Another addition to the app is that it will have pictures and data of the food the user is allergic to so I user can recognize the foods the user is allergic to. 
 
 ## Audience
