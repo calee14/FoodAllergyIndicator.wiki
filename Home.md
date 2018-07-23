@@ -32,9 +32,35 @@ The app targets people who have food allergies and who aren't sure about the foo
 - ```SetAllergiesViewController``` display the list of common food allergies so the user can select which ones the user is allergic to
 - ```CommonAllergiesViewController``` display the common food allergies so the user knows what they look like and gets a little education on what they should look for.
 - ```HistoryViewController``` display a list of the past foods the user has taken pictures of
+- ```HomeViewController``` display the main menu of the app; used to direct user to different features
 
 ## Services
 - ```AllergyAPIService``` a service, probably going to be written in ```Objective-C```: that will take in an image url-link; send it to the Clarifai API, and receive the results to display
 
 # Weekly Milestone
-## Week 4 - Usable Build
+## Week 1 - Usable Build
+- [ ] Setup Storyboards and View Controllers
+  - [ ] ```HomeViewController```
+  - [ ] ```HistoryViewController```
+  - [ ] ```CommonAllergiesViewController```
+  - [ ] ```SetAllergiesViewController```
+  - [ ] ```PhotoResultsViewController```
+  - [ ] ```TakePhotoViewController```
+- [ ] Add segues, UI elements, and outlets for view controllers
+- [ ] Set up Firebase Authentication to create users
+- [ ] Set up Firebase Database and Storage to store images for users
+- [ ] Save allergies for user
+- [ ] Connect to Clarifai's API to predict images
+
+## Week 2 - Add More Features
+- [ ] Check for allergies (use Clarifai's api or a recipe API to check for ingredients)
+  - [ ] Use Clarifai's API to check ingredients
+  - [ ] Use a recipe API to check ingredients
+  - [ ] Use both
+- [ ] Show results for any allergies when user has taken a photo
+- [ ] Make a history of past photos
+- [ ] Add in-app purchases to compensate for the cost of the Clarifai API when the app has reached over 5000 requests
+
+## Week 3 - Polish
+- [ ] Touch up UI
+- [ ] Bug Fixes
