@@ -53,7 +53,7 @@ The app targets people who have food allergies and who aren't sure about the foo
 - [ ] Connect to Clarifai's API to predict images
 
 ## Week 2 - Add More Features
-- Add info and pictures about food allergies
+- [ ] Add info and pictures about food allergies
 - [ ] Check for allergies (use Clarifai's api or a recipe API to check for ingredients)
   - [ ] Use Clarifai's API to check ingredients
   - [ ] Use a recipe API to check ingredients
