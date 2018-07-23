@@ -36,6 +36,7 @@ The app targets people who have food allergies and who aren't sure about the foo
 
 ## Services
 - ```AllergyAPIService``` a service, probably going to be written in ```Objective-C```: that will take in an image url-link; send it to the Clarifai API, and receive the results to display
+  - UPDATE: Clarifai's Apple-SDK now supports ```Swift```; probably won't need to worry about interoperability with ```Swift``` and ```Objective C```
 
 # Weekly Milestone
 ## Week 1 - Usable Build
