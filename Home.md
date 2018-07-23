@@ -53,14 +53,17 @@ The app targets people who have food allergies and who aren't sure about the foo
 - [ ] Connect to Clarifai's API to predict images
 
 ## Week 2 - Add More Features
+- Add info and pictures about food allergies
 - [ ] Check for allergies (use Clarifai's api or a recipe API to check for ingredients)
   - [ ] Use Clarifai's API to check ingredients
   - [ ] Use a recipe API to check ingredients
   - [ ] Use both
 - [ ] Show results for any allergies when user has taken a photo
+- [ ] Alert the user when there are food allergies present in the food
 - [ ] Make a history of past photos
 - [ ] Add in-app purchases to compensate for the cost of the Clarifai API when the app has reached over 5000 requests
 
 ## Week 3 - Polish
 - [ ] Touch up UI
 - [ ] Bug Fixes
+- [ ] Think of a better name than Food Allergy Indicator (might just keep it)
