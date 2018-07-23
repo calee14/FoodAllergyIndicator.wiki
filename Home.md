@@ -64,6 +64,7 @@ The app targets people who have food allergies and who aren't sure about the foo
 - [ ] Add in-app purchases to compensate for the cost of the Clarifai API when the app has reached over 5000 requests
 
 ## Week 3 - Polish
+- [ ] Add disclaimers if the app doesn't see the food allergies
 - [ ] Touch up UI
 - [ ] Bug Fixes
 - [ ] Think of a better name than Food Allergy Indicator (might just keep it)
