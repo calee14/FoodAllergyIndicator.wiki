@@ -41,14 +41,14 @@ The app targets people who have food allergies and who aren't sure about the foo
 # Weekly Milestone
 ## Week 1 - Usable Build
 - [ ] Setup Storyboards and View Controllers
-  - [ ] ```HomeViewController```
+  - [X] ```HomeViewController```
   - [ ] ```HistoryViewController```
   - [ ] ```CommonAllergiesViewController```
-  - [ ] ```SetAllergiesViewController```
-  - [ ] ```PhotoResultsViewController```
-  - [ ] ```TakePhotoViewController```
-- [ ] Add segues, UI elements, and outlets for view controllers
-- [ ] Set up Firebase Authentication to create users
+  - [X] ```SetAllergiesViewController```
+  - [X] ```PhotoResultsViewController```
+  - [X] ```TakePhotoViewController```
+- [X] Add segues, UI elements, and outlets for view controllers
+- [X] Set up Firebase Authentication to create users
 - [ ] Set up Firebase Database and Storage to store images for users
 - [ ] Save allergies for user
 - [ ] Connect to Clarifai's API to predict images
