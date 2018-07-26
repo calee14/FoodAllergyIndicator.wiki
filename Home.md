@@ -49,7 +49,7 @@ The app targets people who have food allergies and who aren't sure about the foo
   - [X] ```TakePhotoViewController```
 - [X] Add segues, UI elements, and outlets for view controllers
 - [X] Set up Firebase Authentication to create users
-- [ ] Set up Firebase Database and Storage to store images for users
+- [X] Set up Firebase Database and Storage to store images for users
 - [X] Save allergies for user
 - [ ] ~~Connect to Clarifai's API to predict images~~
 - [ ] Connect to Clarifai's SDK which is local so I don't have to send an image link to the API
