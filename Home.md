@@ -53,6 +53,8 @@ The app targets people who have food allergies and who aren't sure about the foo
 - [X] Save allergies for user
 - [ ] ~~Connect to Clarifai's API to predict images~~
 - [ ] Connect to Clarifai's SDK which is local so I don't have to send an image link to the API
+  - [ ] Change the model to recognize food
+  - [ ] Get food results
 
 ## Week 2 - Add More Features
 - [ ] Add info and pictures about food allergies
