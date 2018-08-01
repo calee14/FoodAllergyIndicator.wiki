@@ -53,16 +53,16 @@ The app targets people who have food allergies and who aren't sure about the foo
 - [X] Save allergies for user
 - [ ] Connect to Clarifai's API to predict images
 - [X] ~~Connect to Clarifai's SDK which is local so I don't have to send an image link to the API~~
-  - [ ] Change the model to recognize food
-  - [ ] Get food results
+  - [X] Change the model to recognize food
+  - [X] Get food results
 
 ## Week 2 - Add More Features
-- [ ] Add info and pictures about food allergies
-- [ ] Check for allergies (use Clarifai's api or a recipe API to check for ingredients)
-  - [ ] Use Clarifai's API to check ingredients
-  - [ ] Use a recipe API to check ingredients
-  - [ ] Use both
-- [ ] Show results for any allergies when user has taken a photo
+- [] Add info and pictures about food allergies
+- [X] Check for allergies (use Clarifai's api or a recipe API to check for ingredients)
+  - [X] Use Clarifai's API to check ingredients
+  - [X] Use a recipe API to check ingredients
+  - [X] Use both
+- [X] Show results for any allergies when user has taken a photo
 - [ ] Alert the user when there are food allergies present in the food
 - [ ] Make a history of past photos
 - [ ] Add in-app purchases to compensate for the cost of the Clarifai API when the app has reached over 5000 requests
