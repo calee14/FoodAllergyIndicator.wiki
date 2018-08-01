@@ -57,7 +57,7 @@ The app targets people who have food allergies and who aren't sure about the foo
   - [X] Get food results
 
 ## Week 2 - Add More Features
-- [] Add info and pictures about food allergies
+- [ ] Add info and pictures about food allergies
 - [X] Check for allergies (use Clarifai's api or a recipe API to check for ingredients)
   - [X] Use Clarifai's API to check ingredients
   - [X] Use a recipe API to check ingredients
