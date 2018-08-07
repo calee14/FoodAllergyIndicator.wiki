@@ -64,15 +64,15 @@ The app targets people who have food allergies and who aren't sure about the foo
   - [X] Use both
 - [X] Show results for any allergies when user has taken a photo
 - [X] Alert the user when there are food allergies present in the food
-- [ ] Improve Algorithm
-  - [ ] Use Dice's coefficient to find better matches of strings
-  - [ ] Use database to differentiate ingredients from foods
+- [X] Improve Algorithm
+  - [X] Use Dice's coefficient to find better matches of strings
+  - [X] Use database to differentiate ingredients from foods
 - [ ] Make a history of past photos
  requests
-- [ ] Touch up UI
+- [X] Touch up UI
 
 ## Week 3 - Polish
-- [ ] Add in-app purchases to compensate for the cost of the Clarifai API when the app has reached over 5000
-- [ ] Add disclaimers if the app doesn't see the food allergies
+- [X] Add in-app purchases to compensate for the cost of the Clarifai API when the app has reached over 5000
+- [X] Add disclaimers if the app doesn't see the food allergies
 - [ ] Bug Fixes
 - [ ] Think of a better name than Food Allergy Indicator (might just keep it)
