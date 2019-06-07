@@ -78,8 +78,25 @@ The app targets people who have food allergies and who aren't sure about the foo
 - [ ] Think of a better name than Food Allergy Indicator (might just keep it)
 
 ## SUMMER OF 2019
-## WEEK 1
-
+## WEEK 1 and maybe WEEK 2
+- [ ] Relearn all of my code
+- [ ] Redesign the set allergens page (NOTE: Use dummy data for now)
+  - [ ] Change the name of the button to "set important ingredients"
+  - [ ] Redesign the set allergens view controller to important ingredients view controller
+    - [ ] Remove the switch
+    - [ ] Add the delete button instead 
+    - [ ] Add a create button to add ingredients to the table
+  - [ ] Rename some of the variables in the table view and table cell (NOTE: remove the term allergens in most of the views)
+## WEEK 2
+- [ ] Update the database with the user's important ingredients
+  - [ ] Make new services for updating the users important ingredients
+  - [ ] Change the name of the services with the word allergens in them
+  - [ ] Connect the user's ingredients with the database
+## WEEK 3
+- [ ] Change the display results view
+- [ ] Make it so that all important ingredients appear at the top of the results page
+- [ ] Put a confidence score of each ingredient next to it
+- [ ] Display all ingredients from each top recipes when make a request to the recipe api
 
 
 
